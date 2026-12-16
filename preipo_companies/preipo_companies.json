@@ -32,14 +32,6 @@
         }
     },
     {
-        "symbol": "ANTHROPIC",
-        "remarks": {
-            "display_name": "Anthropic",
-            "fullname": "Anthropic PBC",
-            "twitter_handle": "AnthropicAI"
-        }
-    },
-    {
         "symbol": "APPTRONIK",
         "remarks": {
             "display_name": "Apptronik",
